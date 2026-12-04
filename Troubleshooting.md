@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**The game list is empty / "keine Spiele"**
+**"Keine Spiele gefunden."**
 The folder must be `/c64/` (lower case) on a FAT32 card, the files must end in `.d64`. Without a card reader:
 [[USB tools|USB-Tools]].
 
