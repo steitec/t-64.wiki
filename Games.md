@@ -43,9 +43,9 @@ While t-64 is running, games can be copied over USB:
 ```
 
 See [[USB tools|USB-Tools]]. A file that is too long to load (more than 240 characters) is not listed; a
-damaged image shows *Diskette nicht ladbar* and the list again.
+damaged image shows *Cannot load disk* and the list again.
 
 ## Multi-disk games
 
-Choose *Diskette wechseln* in the menu, pick the next disk, and continue. The game keeps running; only the disk is
+Choose *Change disk* in the menu, pick the next disk, and continue. The game keeps running; only the disk is
 swapped. If the new disk cannot be loaded, the previous one stays in the drive.

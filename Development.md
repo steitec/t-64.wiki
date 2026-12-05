@@ -43,7 +43,7 @@ in `src/tdeck/logic/` and is tested on the PC; the drivers around it are tested 
 ## T-Boot
 
 t-64 detects T-Boot by the running partition (`ota_0`/`ota_1`). Under T-Boot it stores its settings in the slot's
-NVS namespace and offers *Zurueck zu T-Boot*. The image is a plain app image; T-Boot installs it into a 5 MB slot.
+NVS namespace and offers *Back to T-Boot*. The image is a plain app image; T-Boot installs it into a 5 MB slot.
 
 ## Changes for all boards
 

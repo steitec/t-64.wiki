@@ -6,7 +6,7 @@
 2. Open the **catalog**; t-64 is listed under **Tools** as *t-64 (C64 Emulator)*.
 3. Install it into a free slot. The download is checked against its sha256.
 
-T-Boot shows the slot as **t-64** with its version. From the t-64 menu, *Zurueck zu T-Boot* returns to the
+T-Boot shows the slot as **t-64** with its version. From the t-64 menu, *Back to T-Boot* returns to the
 launcher; power-on always starts in T-Boot.
 
 ## Release image

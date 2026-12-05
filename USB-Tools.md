@@ -13,7 +13,7 @@ python scripts/t64_upload.py rm game.d64              # delete
 ```
 
 A file is first written as `.upload.tmp`, checked with CRC32 and only then renamed, so a broken transfer never
-leaves a half game in the list. A `.d64` (170 KB) takes about 2.5 s. Restart t-64 (or open *Diskette wechseln*)
+leaves a half game in the list. A `.d64` (170 KB) takes about 2.5 s. Restart t-64 (or open *Change disk*)
 to see new games in the list.
 
 Do not overwrite the disk that is currently in the drive while a game is running.

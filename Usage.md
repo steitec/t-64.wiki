@@ -23,7 +23,7 @@ run.
 | **Hold click 1 s** | **menu** |
 | Keyboard | C64 keyboard; Alt + key gives the digits and symbols printed on the keys |
 
-A short roll of the trackball holds the direction for 120 ms (adjustable in the menu: *Trackball-Halten*). Keep
+A short roll of the trackball holds the direction for 120 ms (adjustable in the menu: *Trackball hold*). Keep
 rolling to keep moving.
 
 The stock keyboard firmware of the T-Deck reports key presses only, no releases: every key is held for about
@@ -39,15 +39,15 @@ Hold the trackball click for one second. The game pauses (sound too) while the m
 
 | Item | Effect |
 |---|---|
-| Weiter spielen | back to the game (also `q`) |
-| Sondertasten | send a C64 key the keyboard does not have, see below |
-| Diskette wechseln | game list; the chosen disk is put into the drive |
-| Joystick-Port | `< 1 >` / `< 2 >` with trackball left/right; **remembered per game** |
-| Lautstaerke | volume, 0–255 in steps of 16 |
-| Trackball-Halten | how long a trackball pulse holds the direction, 60–250 ms |
+| Continue | back to the game (also `q`) |
+| Special keys | send a C64 key the keyboard does not have, see below |
+| Change disk | game list; the chosen disk is put into the drive |
+| Joystick port | `< 1 >` / `< 2 >` with trackball left/right; **remembered per game** |
+| Volume | volume, 0–255 in steps of 16 |
+| Trackball hold | how long a trackball pulse holds the direction, 60–250 ms |
 | Reset | restart the C64 (the disk stays in the drive) |
-| Ausschalten | power off; a trackball click wakes the T-Deck again |
-| Zurueck zu T-Boot | back to the launcher (only shown under T-Boot) |
+| Power off | power off; a trackball click wakes the T-Deck again |
+| Back to T-Boot | back to the launcher (only shown under T-Boot) |
 
 The header shows the battery voltage. Settings are saved in flash (NVS); under T-Boot in the slot's own area.
 
