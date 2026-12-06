@@ -6,7 +6,8 @@ The folder must be `/c64/` (lower case) on a FAT32 card, the files must end in `
 
 **A game loads, but the joystick does nothing**
 Many games read the joystick in **port 1**, others in port 2 (default). Open the menu (hold click 1 s) and switch
-*Joystick port*; t-64 remembers it for this game. Example: Boulder Dash UX1 needs port 1.
+*Joystick port*; t-64 remembers it for this game. Example: Boulder Dash UX1 needs port 1, Maniac Mansion/Zak McKracken port 2. Trackball left/right on *Joystick port*
+switches it at once, so check it if the joystick suddenly stops working in a game that worked before.
 
 **A game hangs while loading or shows a black screen**
 The game probably uses its own fast loader or copy protection, which the file-level floppy does not emulate. Try

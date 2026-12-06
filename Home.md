@@ -11,7 +11,7 @@ and the SID sound comes out of the built-in speaker.
 
 - **Full C64 picture** on the 320×240 display (320×200 plus border).
 - **Built-in keyboard** as C64 keyboard; special keys (F1–F8, RUN/STOP, RESTORE …) from the menu.
-- **Trackball joystick:** roll = direction, click = fire, port 1 or 2, remembered per game.
+- **Trackball joystick:** roll = direction, click = fire (Space or A can fire too), port 1 or 2, remembered per game.
 - **Games from the SD card:** `.d64` files in `/c64/`, game list with autostart.
 - **Sound** through the built-in speaker, volume in the menu.
 - **USB tools:** copy games to the SD card and take screenshots without a card reader.

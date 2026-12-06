@@ -40,7 +40,7 @@ Tested games:
 | Boulder Dash (UX1 Trilogy 2023) | plays well; needs **joystick port 1** (set it once in the menu) |
 | B.C. II – Grog's Revenge | loads its parts from the disk |
 | Defender of the Crown | two-disk versions: change disk in the menu when asked |
-| Maniac Mansion, Zak McKracken (EasyFlash `.crt`) | play and save (one save slot per game); save key F2 = *SHIFT+F1* in *Special keys*; trackball hold 20–60 ms for fine cursor steps |
+| Maniac Mansion, Zak McKracken (EasyFlash `.crt`) | play and save (one save slot per game); save key F2 = *SHIFT+F1* in *Special keys*; trackball hold 20–60 ms for fine cursor steps; joystick port 2; *Fire key* `A` (space is pause) |
 
 Disk images are opened **read-only**: games and programs cannot save to the `.d64` (high scores, save games).
 EasyFlash cartridges can save, see above.

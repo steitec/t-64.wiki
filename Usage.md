@@ -20,6 +20,7 @@ run.
 |---|---|
 | Roll trackball | joystick direction |
 | Short click | fire |
+| Space or A | fire too, if chosen as *Fire key* in the menu |
 | **Hold click 1 s** | **menu** |
 | Keyboard | C64 keyboard; Alt + key gives the digits and symbols printed on the keys |
 
@@ -28,7 +29,8 @@ rolling holds it for at least 150 ms, so a short hold time gives fine steps when
 quickly when rolling fast. Keep rolling to keep moving.
 
 The stock keyboard firmware of the T-Deck reports key presses only, no releases: every key is held for about
-50 ms. Games that need a key to be held down are best played with the joystick.
+50 ms. Games that need a key to be held down are best played with the joystick. The same goes for the *Fire key*:
+each press is a short shot; to hold fire, hold the trackball click.
 
 <img src="images/game.png" alt="Boulder Dash" width="320">
 
@@ -46,6 +48,7 @@ Hold the trackball click for one second. The game pauses (sound too) while the m
 | Joystick port | `< 1 >` / `< 2 >` with trackball left/right; **remembered per game** |
 | Volume | volume, 0–255 in steps of 16 |
 | Trackball hold | how long a single trackball pulse holds the direction, 20–250 ms |
+| Fire key | `off` / `Space` / `A`: this key is joystick fire instead of a C64 key (since 0.2.1). Take `A` in games that use the space bar, e.g. pause in Maniac Mansion |
 | Reset | restart the C64 (the disk stays in the drive) |
 | Power off | power off; a trackball click wakes the T-Deck again |
 | Back to T-Boot | back to the launcher (only shown under T-Boot) |
