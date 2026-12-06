@@ -1,0 +1,49 @@
+Changes of t-64, the LilyGO T-Deck port of [T-HMI-C64](https://github.com/retroelec/T-HMI-C64). Releases are git
+tags `vMAJOR.MINOR.PATCH` with an app image for a [T-Boot](https://github.com/steitec/t-boot) slot; the build takes
+the version from `git describe`, so builds between releases show e.g. `0.1.2-3-gabc1234`.
+
+## 0.2.1 – 2026-12-06
+
+- Menu item "Fire key" (off/Space/A): the chosen key fires as well (a short shot per press, the keyboard reports no
+  release; hold fire with the trackball click). A is for games that use space, e.g. pause in Maniac Mansion. Off
+  by default, the key is then the C64 key as before.
+
+## 0.2.0 – 2026-12-05
+
+- Cartridges (`.crt`): normal 8K/16K/Ultimax, Ocean, Magic Desk, EasyFlash with saving to `<name>.sav`.
+  Cartridges show up in the game list with `[crt]`.
+- Menu item "Change disk/module".
+- Trackball accelerates: a single pulse holds the direction only for the set hold time (now down to 20 ms, before:
+  60 ms), fast rolling holds it for at least 150 ms. Fine cursor steps and quick moves across the screen, e.g. in
+  Zak McKracken.
+- Sprites keep running through all their rows when a game moves them down while they are drawn (multiplexing):
+  the characters in Zak McKracken were only visible as stripes.
+
+## 0.1.2 – 2026-12-05
+
+- Game list, menu, special keys and messages in English (before: German).
+- README starts with the T-Deck section: screenshots, what works, quick install with T-Boot.
+
+## 0.1.1 – 2026-12-04
+
+- Screenshot of the display over USB: `scripts/t64_screenshot.py` (PNG, 320x240; `--scale 2` for 640x480).
+- Menu with inverted header.
+- Game list: a `>` at the end marks names that are too long for the line.
+- Wiki with screenshots: https://github.com/steitec/t-64/wiki
+
+## 0.1.0 – 2026-12-04
+
+First release.
+
+- Picture on the built-in display, built-in keyboard as C64 keyboard.
+- Trackball as joystick (port 1/2, remembered per game), click = fire, hold 1 s = menu.
+- Games as `.d64` in `/c64/` on the SD card, game list with autostart; copy games over USB with
+  `scripts/t64_upload.py`.
+- SID sound through the built-in speaker.
+- Menu: special keys (F1–F8, RUN/STOP, RESTORE …), change disk, joystick port, volume, trackball hold time, reset,
+  power off, back to T-Boot.
+- Runs as a T-Boot slot; T-Boot shows it as t-64 with its version.
+- Floppy: memory commands with missing arguments are rejected instead of reading past the end of the buffer
+  (crashed with Boulder Dash UX1).
+
+Releases with images and checksums: [github.com/steitec/t-64/releases](https://github.com/steitec/t-64/releases) · source of this page: [CHANGELOG.md](https://github.com/steitec/t-64/blob/main/CHANGELOG.md)

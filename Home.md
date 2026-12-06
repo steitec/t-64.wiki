@@ -19,12 +19,13 @@ and the SID sound comes out of the built-in speaker.
 
 ## Pages
 
-- [[Installation]] – T-Boot catalog, release image, building from source
+- [[Installation]] – step by step with T-Boot (recommended), flashing the `.bin`, building from source
 - [[Games]] – the SD card folder, which disk images work, copying games over USB
 - [[Usage]] – game list, controls, menu, special keys
 - [[USB tools|USB-Tools]] – upload, list, delete, screenshots
 - [[Troubleshooting]] – games that hang, keys, joystick port
 - [[Development]] – project layout, tests, changes to T-HMI-C64
+- [[Changelog]] – all versions and their changes
 
 ## License
 
