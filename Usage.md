@@ -22,7 +22,7 @@ run.
 | Short click | fire |
 | Space or A | fire too, if chosen as *Fire key* in the menu |
 | **Hold click 1 s** | **menu** |
-| Keyboard | C64 keyboard; Alt + key gives the digits and symbols printed on the keys |
+| Keyboard | C64 keyboard; Sym + key gives the digits and symbols printed on the keys |
 
 A short roll of the trackball holds the direction for 120 ms (adjustable in the menu: *Trackball hold*). Fast
 rolling holds it for at least 150 ms, so a short hold time gives fine steps when rolling slowly and still moves
@@ -31,6 +31,23 @@ quickly when rolling fast. Keep rolling to keep moving.
 The stock keyboard firmware of the T-Deck reports key presses only, no releases: every key is held for about
 50 ms. Games that need a key to be held down are best played with the joystick. The same goes for the *Fire key*:
 each press is a short shot; to hold fire, hold the trackball click.
+
+### With the T-Keyboard firmware
+
+With the [T-Keyboard firmware](https://github.com/steitec/t-keyboard) on the keyboard controller, t-64 detects it
+at start and uses its event mode: every key is held exactly as long as you hold it, several keys at once reach
+the C64, and the fire key holds fire while it is held. Fast typing stays safe: a key pressed within 150 ms of the
+previous one replaces it (as on a real keyboard when you roll over), keys held longer stay down together. The Alt
+key then gives the C64 keys the T-Deck lacks:
+
+| Keys | C64 |
+|---|---|
+| Alt + W E R S D F Z X (printed 1–8) | F1–F8 |
+| Alt + Q | RUN/STOP (with Shift: Shift+RUN/STOP) |
+| Alt + Backspace | RESTORE |
+| Alt + C | C= for the next key (press again to cancel) |
+| Alt + K | CTRL for the next key (press again to cancel) |
+| Alt + B | keyboard light on/off |
 
 <img src="images/game.png" alt="Boulder Dash" width="320">
 
