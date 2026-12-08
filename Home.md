@@ -2,7 +2,7 @@
 
 t-64 is a **Commodore 64 emulator for the LilyGO T-Deck** and **T-Deck Plus**, a port of
 [T-HMI-C64](https://github.com/retroelec/T-HMI-C64) by retroelec. It is made for playing C64 games on the go:
-the built-in keyboard is the C64 keyboard, the trackball is the joystick, games are `.d64` files on the SD card,
+the built-in keyboard is the C64 keyboard, the trackball is the joystick, games are `.d64`, `.crt` or `.t64` files on the SD card,
 and the SID sound comes out of the built-in speaker.
 
 <img src="images/game.png" alt="Boulder Dash running on the T-Deck" width="320">
@@ -12,7 +12,7 @@ and the SID sound comes out of the built-in speaker.
 - **Full C64 picture** on the 320×240 display (320×200 plus border).
 - **Built-in keyboard** as C64 keyboard; special keys (F1–F8, RUN/STOP, RESTORE …) from the menu.
 - **Trackball joystick:** roll = direction, click = fire (Space or A can fire too), port 1 or 2, remembered per game.
-- **Games from the SD card:** `.d64` files in `/c64/`, game list with autostart.
+- **Games from the SD card:** `.d64` disks, `.crt` cartridges and `.t64` tapes in `/c64/`, game list with autostart.
 - **Sound** through the built-in speaker, volume in the menu.
 - **USB tools:** copy games to the SD card and take screenshots without a card reader.
 - **Runs under [T-Boot](https://github.com/steitec/t-boot)** (install from the T-Boot catalog) or standalone.

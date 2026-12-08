@@ -2,9 +2,9 @@
 
 ## The SD card folder
 
-Games are **`.d64` disk images** and **`.crt` cartridges** in the folder **`/c64/`** on the SD card (FAT32). The
-game list shows every `.d64` and `.crt` file there, sorted by name; cartridges end in `[crt]`, underscores are shown
-as spaces and long names are cut with `>`.
+Games are **`.d64` disk images**, **`.crt` cartridges** and **`.t64` tape images** in the folder **`/c64/`** on the
+SD card (FAT32). The game list shows every `.d64`, `.crt` and `.t64` file there, sorted by name; cartridges end in
+`[crt]`, tape images in `[t64]`, underscores are shown as spaces and long names are cut with `>`.
 
 <img src="images/gamelist.png" alt="Game list" width="320">
 
@@ -16,7 +16,8 @@ Without a card, without the folder or with an empty folder, t-64 shows a hint an
 |---|---|
 | `.d64` (1541 disk) | yes |
 | `.g64`, `.nib` (raw GCR disks) | no |
-| `.tap` (tape) | no |
+| `.t64` (tape image) | yes, the first program on the tape |
+| `.tap` (raw tape recording) | no |
 | `.crt` (cartridge) | normal 8K/16K/Ultimax, Ocean, Magic Desk, EasyFlash; no freezers, up to 1 MB |
 | `.d71`, `.d81` | no |
 
@@ -24,6 +25,12 @@ The floppy is emulated **at file level** through KERNAL hooks, not as a real 154
 normal KERNAL routines work; games with their **own fast loader or copy protection may hang**. When several
 versions of a game are available, pick a cracked or "1-file" `.d64` version (often marked as *cracked*, *fixed* or
 *trained*, or released by groups such as Hokuto Force or ONSLAUGHT).
+
+## Tape images
+
+Choosing a `.t64` restarts the C64, copies the first program of the tape straight into memory and types `RUN`.
+Tapes with several programs only start the first one; games that load more parts from tape do not work. Many
+converters wrote a wrong end address into the file; t-64 takes the length from the file instead.
 
 ## Cartridges
 

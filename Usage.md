@@ -61,11 +61,12 @@ Hold the trackball click for one second. The game pauses (sound too) while the m
 |---|---|
 | Continue | back to the game (also `q`) |
 | Special keys | send a C64 key the keyboard does not have, see below |
-| Change disk/module | game list; the chosen disk is put into the drive, a chosen cartridge is inserted and started |
+| Change disk/module | game list; the chosen disk is put into the drive, a chosen cartridge is inserted and started, a chosen tape (`.t64`) is loaded and started after a restart |
 | Joystick port | `< 1 >` / `< 2 >` with trackball left/right; **remembered per game** |
 | Volume | volume, 0–255 in steps of 16 |
 | Trackball hold | how long a single trackball pulse holds the direction, 20–250 ms |
 | Fire key | `off` / `Space` / `A`: this key is joystick fire instead of a C64 key (since 0.2.1). Take `A` in games that use the space bar, e.g. pause in Maniac Mansion |
+| Sleep after | `off` / `1` / `5` / `10 min` (5 by default, since 0.3.0): without key or trackball input for that long the game pauses and the display goes dark; a trackball click wakes the T-Deck and the game continues |
 | Reset | restart the C64 (the disk stays in the drive) |
 | Power off | power off; a trackball click wakes the T-Deck again |
 | Back to T-Boot | back to the launcher (only shown under T-Boot) |
