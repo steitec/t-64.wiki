@@ -49,6 +49,11 @@ key then gives the C64 keys the T-Deck lacks:
 | Alt + K | CTRL for the next key (press again to cancel) |
 | Alt + B | keyboard light on/off |
 
+T-Keyboard [0.1.0](https://github.com/steitec/t-keyboard/releases/tag/v0.1.0) is released and tested with
+t-64. Installing it means opening the T-Deck and flashing the keyboard controller with a USB-TTL adapter; follow
+[Flashing step by step](https://github.com/steitec/t-keyboard/wiki/Flashing-step-by-step) and mind its antenna
+warning: never switch the T-Deck on without its LoRa antenna while a firmware that transmits can boot.
+
 <img src="images/game.png" alt="Boulder Dash" width="320">
 
 ## The menu

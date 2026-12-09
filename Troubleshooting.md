@@ -21,7 +21,9 @@ Disk images are read-only. EasyFlash cartridges save to `<name>.sav` next to the
 
 **A key is not recognized / is too short for the game**
 The T-Deck keyboard reports presses only, so keys are held for about 50 ms. Use the joystick where possible;
-F-keys, RUN/STOP and RESTORE are in *Special keys*.
+F-keys, RUN/STOP and RESTORE are in *Special keys*. With the
+[T-Keyboard firmware](https://github.com/steitec/t-keyboard/releases/tag/v0.1.0) on the keyboard controller,
+keys are held as long as you hold them (see [[Usage]]).
 
 **The trackball is too sluggish or too twitchy**
 Change *Trackball hold* in the menu: shorter is more precise, longer moves further per roll. Fast rolling always
