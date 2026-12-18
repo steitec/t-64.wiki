@@ -152,12 +152,18 @@ and version (`t-64 0.1.0`) come from the git tag.
 
 ## Standalone (without T-Boot)
 
+Installing with T-Boot is recommended. Without it, the **[t-64 web flasher](https://steitec.github.io/t-64/)**
+(Chrome/Edge, T-Deck connected over USB) installs t-64 on its own. **This replaces T-Boot and the firmwares in its slots.**
+To go back, use the [T-Boot web flasher](https://steitec.github.io/t-boot/).
+
+From the source:
+
 ```bash
 pio run -e tdeck -t upload
 ```
 
 This writes bootloader, partition table (`partitions_standalone.csv`, one 6 MB app) and t-64. **It replaces
-T-Boot and every firmware in its slots.** Standalone use is untested on hardware.
+T-Boot and every firmware in its slots.**
 
 ## Next
 
