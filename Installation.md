@@ -16,7 +16,7 @@ The screenshots show a T-Deck with Meshtastic in slot 1 and the SSH terminal t-S
 ### 0. T-Boot
 
 If T-Boot is not on the T-Deck yet, install it first: open
-**[steitec.github.io/t-boot](https://steitec.github.io/t-boot/)** in Chrome or Edge, connect the T-Deck by USB and
+**[steitec.github.io/t-boot](https://steitec.github.io/t-boot/)** in Chrome, Edge or Firefox (151 or newer), connect the T-Deck by USB and
 click **Install T-Boot** (details in the [T-Boot wiki](https://github.com/steitec/t-boot/wiki/Installation)).
 Installed firmwares in the slots stay where they are.
 
@@ -153,7 +153,7 @@ and version (`t-64 0.1.0`) come from the git tag.
 ## Standalone (without T-Boot)
 
 Installing with T-Boot is recommended. Without it, the **[t-64 web flasher](https://steitec.github.io/t-64/)**
-(Chrome/Edge, T-Deck connected over USB) installs t-64 on its own. **This replaces T-Boot and the firmwares in its slots.**
+(Chrome, Edge or Firefox 151+, T-Deck connected over USB) installs t-64 on its own. **This replaces T-Boot and the firmwares in its slots.**
 To go back, use the [T-Boot web flasher](https://steitec.github.io/t-boot/).
 
 From the source:
