@@ -78,7 +78,7 @@ Tap **Start now**, or on the dashboard tap the t-64 tile (or roll the trackball 
 
 <img src="images/gamelist.png" alt="t-64 game list" width="400">
 
-t-64 starts with the game list of the `.d64` and `.crt` files in `/c64/` on the SD card; without games, `q` starts
+t-64 starts with the game list of the `.d64`, `.crt` and `.t64` files in `/c64/` on the SD card; without games, `q` starts
 into BASIC. Put games on the card: [[Games]].
 
 **After:** back in T-Boot, slot 2 shows **t-64 (C64 Emulator)** with its version.

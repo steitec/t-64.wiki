@@ -1,7 +1,8 @@
 # Troubleshooting
 
 **"No games found."**
-The folder must be `/c64/` (lower case) on a FAT32 card, the files must end in `.d64`. Without a card reader:
+The folder must be `/c64/` (lower case) on a FAT32 card, the files must end in `.d64`, `.crt` or `.t64`
+(`.tap`, `.g64`, `.d81` and `.prg` files are not listed, see [[Games]]). Without a card reader:
 [[USB tools|USB-Tools]].
 
 **A game loads, but the joystick does nothing**
